@@ -11,6 +11,7 @@
     <modules>
         <module>ControlFlowTypeMerge</module>
         <module>ClassLoaderAwareResourceRelativePaths</module>
+        <module>RecordComponentMissingAccessor</module>
     </modules>
 
     <properties>

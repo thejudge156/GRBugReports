@@ -1,0 +1,12 @@
+{
+  "reflection": [
+    {
+      "type": "Main$Intact",
+      "allDeclaredMethods": true
+    },
+    {
+      "type": "Main$Broken",
+      "allDeclaredMethods": true
+    }
+  ]
+}
